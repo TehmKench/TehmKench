@@ -1,14 +1,10 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0a0f2c,50:12257a,100:2b6cff&text=TehmKench&fontColor=ffffff&fontSize=64&fontAlignY=38&desc=Egoist%20Developer&descAlignY=60&descSize=18&animation=twinkling" width="100%" alt="TehmKench"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0a0f2c,50:12257a,100:2b6cff&text=TehmKench&fontColor=ffffff&fontSize=64&fontAlignY=38&animation=twinkling" width="100%" alt="TehmKench"/>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=900&color=6EA8FF&center=true&vCenter=true&width=560&lines=Every+merged+PR+is+a+goal.;Read+the+field.+Find+the+gap.+Shoot.;Devour+the+bug.+Evolve." alt="intro"/>
+<img src="https://media.tenor.com/IRIvZvjXv3gAAAAC/isagi-yoichi.gif" width="100%" alt="Isagi volley"/>
 
-<br/>
-
-<img src="https://media.tenor.com/5RAZQqo3MokAAAAC/ego-kinpachi-blue-lock.gif" width="80%" alt="Ego Jinpachi"/>
-
-<sub><i>"Talent is something you make bloom. Instinct is something you polish."</i></sub>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=6EA8FF&center=true&vCenter=true&width=600&lines=Open+source+contributor;Small+PRs%2C+real+projects;Java+%C2%B7+Python+%C2%B7+Kotlin+%C2%B7+Linux" alt="intro"/>
 
 </div>
 
@@ -16,25 +12,21 @@
 
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="55%" valign="top">
 
-### This profile is a scoreboard
+### About this profile
 
-I don't want this page to be a list of tutorials or toy repos.
-I want it to be built on **contributions**: real pull requests to real projects that other people use.
+This profile is built around **contributions**, not side projects.
+I want it to show pull requests to real projects that other people use every day.
 
-- Every merged PR is a goal.
-- Every review I get is a lesson from a better striker.
-- Every issue I close is space on the field nobody else was looking at.
-
-The goal is simple: show up in other people's projects, not just my own.
+- Small, focused PRs that are easy to review
+- Read the contributing guide and the existing code first
+- Translations, docs, bug fixes and good first issues all count
 
 </td>
-<td width="42%" align="center" valign="middle">
+<td width="45%" align="center" valign="middle">
 
-<img src="https://media.tenor.com/0YxII9ouEE4AAAAd/isagi-yoichi-blue-lock.gif" width="100%" alt="Isagi"/>
-
-<sub><i>Metavision: see the whole field first.</i></sub>
+<img src="https://media.tenor.com/wjwcRBMuM4QAAAAC/aiku-flow.gif" width="100%" alt="Isagi"/>
 
 </td>
 </tr>
@@ -44,48 +36,37 @@ The goal is simple: show up in other people's projects, not just my own.
 
 <div align="center">
 
-### Goals so far
+### Contributions
 
-| Project | Contribution | Status |
+| Project | Pull request | Status |
 |---|---|---|
-| [logisim-evolution](https://github.com/logisim-evolution/logisim-evolution) | [#3261](https://github.com/logisim-evolution/logisim-evolution/pull/3261) Spanish translation for the simulation preset selector | ![PR status](https://img.shields.io/github/pulls/detail/state/logisim-evolution/logisim-evolution/3261?style=flat-square&color=2b6cff) |
+| [logisim-evolution](https://github.com/logisim-evolution/logisim-evolution) | [#3261](https://github.com/logisim-evolution/logisim-evolution/pull/3261) Spanish translation for the simulation preset selector | ![status](https://img.shields.io/github/pulls/detail/state/logisim-evolution/logisim-evolution/3261?style=flat-square&color=2b6cff&label=) |
+
+<br/>
+
+<img src="https://media.tenor.com/3dLVQy5LFq8AAAAC/barou-barou-goal.gif" width="49%" alt="Barou"/>
+<img src="https://media.tenor.com/oyMC5Li84zAAAAAC/itoshi-rin-blue-lock.gif" width="49%" alt="Rin"/>
 
 </div>
 
 <br/>
 
-<table>
-<tr>
-<td width="42%" align="center" valign="middle">
+### Projects I want to contribute to
 
-<img src="https://media.tenor.com/1c5s9cZyNEwAAAAd/isagi-goal.gif" width="100%" alt="Isagi goal"/>
-
-</td>
-<td width="58%" valign="top">
-
-### How I play
-
-**See the whole field.**<br/>
-Read the existing code and the contributing guide before writing a line.
-
-**Less code, more goals.**<br/>
-Small, focused PRs that are easy to review and easy to merge.
-
-**Devour and evolve.**<br/>
-Every review comment makes the next PR better.
-
-**Ego, not arrogance.**<br/>
-I want to be the best, so I welcome every code review.
-
-</td>
-</tr>
-</table>
+| Project | Why |
+|---|---|
+| [logisim-evolution](https://github.com/logisim-evolution/logisim-evolution) | Digital logic simulator in Java. Keep improving the Spanish translation and docs. |
+| [OpenRefine](https://github.com/OpenRefine/OpenRefine) | Java data-cleaning tool with a friendly community and good first issues. |
+| [KeePassXC](https://github.com/keepassxreboot/keepassxc) | The password manager I use every day. |
+| [niri](https://github.com/YaLTeR/niri) | The scrollable tiling Wayland compositor running on my laptop. |
+| [Ollama](https://github.com/ollama/ollama) | Running local LLMs, which I use daily. |
+| [Obsidian community plugins](https://github.com/obsidianmd/obsidian-releases) | My notes live in Obsidian. |
 
 <br/>
 
 <div align="center">
 
-### The field
+### Contribution graph
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TehmKench/TehmKench/output/snake-dark.svg"/>
@@ -94,8 +75,8 @@ I want to be the best, so I welcome every code review.
 
 <br/><br/>
 
-<img src="https://media.tenor.com/5bh1HboHBL8AAAAd/shidou-ryusei-the-demon.gif" width="45%" alt="Shidou"/>
-<img src="https://media.tenor.com/5_iFYFxRAxoAAAAd/nagi-seishiro.gif" width="45%" alt="Nagi"/>
+<img src="https://media.tenor.com/1lZPO3XCDJwAAAAC/chigiri-hyoma-gif.gif" width="49%" alt="Chigiri"/>
+<img src="https://media.tenor.com/XNaTaOL7wtAAAAAC/kaiser-kaiser.gif" width="35%" alt="Kaiser"/>
 
 <br/>
 
