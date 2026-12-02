@@ -5,7 +5,7 @@
 </div>
 
 <div align="center">
-  <img src="assets/isagi.jpg" width="600" alt="Isagi Yoichi"/>
+  <img src="assets/banner.jpg" width="100%" alt="Blue Lock"/>
 </div>
 
 ```console
@@ -42,10 +42,12 @@ $ ls /usr/bin | grep stack
 <img src="https://skillicons.dev/icons?i=java,python,mysql,linux,git,bash&theme=dark" alt="stack"/>
 
 <div align="center">
-  <img src="assets/bachira.jpg" width="49%" alt="Bachira"/>
-  <img src="assets/rin.jpg" width="49%" alt="Rin"/>
-  <img src="assets/nagi.jpg" width="49%" alt="Nagi"/>
-  <img src="assets/ego.jpg" width="49%" alt="Ego Jinpachi"/>
+  <img src="assets/isagi.jpg" width="15%" alt="Isagi"/>
+  <img src="assets/bachira.jpg" width="15%" alt="Bachira"/>
+  <img src="assets/nagi.jpg" width="15%" alt="Nagi"/>
+  <img src="assets/rin.jpg" width="15%" alt="Rin"/>
+  <img src="assets/chigiri.jpg" width="15%" alt="Chigiri"/>
+  <img src="assets/barou.jpg" width="15%" alt="Barou"/>
 </div>
 
 ```console
