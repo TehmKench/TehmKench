@@ -4,6 +4,10 @@
 
 </div>
 
+<div align="center">
+  <img src="https://media.tenor.com/5XUkpMm5hSwAAAAM/isagi-blue-lock.gif" width="480" alt="Isagi Yoichi"/>
+</div>
+
 ```console
 $ whoami
 TehmKench, open source contributor
@@ -36,6 +40,12 @@ $ ls /usr/bin | grep stack
 ```
 
 <img src="https://skillicons.dev/icons?i=java,python,mysql,linux,git,bash&theme=dark" alt="stack"/>
+
+<div align="center">
+  <img src="https://media.tenor.com/8Fwf3UbEI34AAAAM/bachira-meguru-monster.gif" height="150" alt="Bachira"/>
+  <img src="https://media.tenor.com/5RAZQqo3MokAAAAC/ego-kinpachi-blue-lock.gif" height="150" alt="Ego Jinpachi"/>
+  <img src="https://media.tenor.com/5_iFYFxRAxoAAAAM/nagi-seishiro.gif" height="150" alt="Nagi"/>
+</div>
 
 ```console
 $ git log --graph
