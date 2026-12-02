@@ -1,48 +1,47 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0a0f2c,50:12257a,100:2b6cff&text=TehmKench&fontColor=ffffff&fontSize=72&fontAlignY=45&desc=contribute%20%C2%B7%20learn%20%C2%B7%20build&descAlignY=65&descSize=20&animation=twinkling" width="100%" alt="TehmKench"/>
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=800&color=6EA8FF&center=true&vCenter=true&width=640&lines=Contributing+to+open+source;Learning+in+public;Shipping+my+own+projects" alt="intro"/>
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=java,kotlin,python,js,mysql,postgres,linux,git,bash&theme=dark" alt="stack"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2500&pause=1200&color=39D353&center=true&vCenter=true&width=700&height=60&lines=%24+whoami;TehmKench;%24+git+commit+-m+%22contribute.+learn.+build.%22" alt="whoami"/>
 
 </div>
 
-<br/>
+```console
+$ whoami
+TehmKench, open source contributor
 
-## Contributions
+$ cat about.txt
+I contribute to projects other people use,
+learn something new every day,
+and build my own things along the way.
+```
 
-Pull requests to projects that other people use.
+```console
+$ git log --author=TehmKench --contributions
+* logisim-evolution  #3261  Spanish translation for the simulation preset selector
+```
 
-| Project | Pull request | Status |
-|---|---|---|
-| [logisim-evolution](https://github.com/logisim-evolution/logisim-evolution) | [#3261](https://github.com/logisim-evolution/logisim-evolution/pull/3261) Spanish translation for the simulation preset selector | ![status](https://img.shields.io/github/pulls/detail/state/logisim-evolution/logisim-evolution/3261?style=flat-square&color=2b6cff&label=) |
+![logisim-evolution #3261](https://img.shields.io/github/pulls/detail/state/logisim-evolution/logisim-evolution/3261?style=for-the-badge&color=39d353&labelColor=0d1117&label=logisim-evolution%20%233261)
 
-**Next on my list:** [OpenRefine](https://github.com/OpenRefine/OpenRefine) · [KeePassXC](https://github.com/keepassxreboot/keepassxc) · [niri](https://github.com/YaLTeR/niri) · [Ollama](https://github.com/ollama/ollama)
+```console
+$ ls ~/projects
+(coming soon)
 
-## Learning
+$ cat learning.txt
+Java
+SQL
+Open source workflow: big codebases, reviews, CI
+```
 
-What I'm working on right now.
+```console
+$ ls /usr/bin | grep stack
+```
 
-- **Android with Kotlin**
-- **SQL and database design**
-- **Open source workflow:** reading big codebases, reviews, CI
+<img src="https://skillicons.dev/icons?i=java,python,mysql,linux,git,bash&theme=dark" alt="stack"/>
 
-## My projects
-
-My own repos will show up here as I publish them.
-
-<br/>
-
-<div align="center">
+```console
+$ git log --graph
+```
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TehmKench/TehmKench/output/snake-dark.svg"/>
   <img src="https://raw.githubusercontent.com/TehmKench/TehmKench/output/snake.svg" width="100%" alt="Contribution snake"/>
 </picture>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:2b6cff,50:12257a,100:0a0f2c&section=footer" width="100%" alt=""/>
