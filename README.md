@@ -41,15 +41,6 @@ $ ls /usr/bin | grep stack
 
 <img src="https://skillicons.dev/icons?i=java,python,mysql,linux,git,bash&theme=dark" alt="stack"/>
 
-<div align="center">
-  <img src="assets/isagi.jpg" width="15%" alt="Isagi"/>
-  <img src="assets/bachira.jpg" width="15%" alt="Bachira"/>
-  <img src="assets/nagi.jpg" width="15%" alt="Nagi"/>
-  <img src="assets/rin.jpg" width="15%" alt="Rin"/>
-  <img src="assets/chigiri.jpg" width="15%" alt="Chigiri"/>
-  <img src="assets/barou.jpg" width="15%" alt="Barou"/>
-</div>
-
 ```console
 $ git log --graph
 ```
